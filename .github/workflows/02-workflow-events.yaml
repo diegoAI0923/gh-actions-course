@@ -1,10 +1,10 @@
 name: "02 - Workflow Events"
 on:
-  push:
+  # push:
   workflow_dispatch:
-  pull_request:
-  schedule:
-    - cron: '*/5 * * * *'
+  # pull_request:
+  # schedule:
+  #   - cron: '*/5 * * * *'
 jobs:
   echo-ubuntu:
     runs-on: ubuntu-latest
